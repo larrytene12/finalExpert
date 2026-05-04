@@ -1,0 +1,14 @@
+gradio==5.50.0
+mistralai
+openai
+langchain
+langchain-huggingface
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+pypdf
+python-docx
+fpdf2
+numpy
+python-dotenv
